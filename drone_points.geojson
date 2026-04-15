@@ -1,0 +1,13 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.84098775, 54.97180308] }, "properties": { "name": "DJI_0034.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0034.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.84106841, 54.97183183] }, "properties": { "name": "DJI_0035.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0035.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.84095486, 54.97182291] }, "properties": { "name": "DJI_0140.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0140.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.84107694, 54.97185777] }, "properties": { "name": "DJI_0141.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0141.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.83966961, 54.97145772] }, "properties": { "name": "DJI_0093.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0093.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.83962797, 54.97144425] }, "properties": { "name": "DJI_0129.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0129.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.83974619, 54.97147975] }, "properties": { "name": "DJI_0130.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0130.JPG" } },
+    { "type": "Feature", "geometry": { "type": "Point", "coordinates": [-2.83961041, 54.97159563] }, "properties": { "name": "DJI_0159.JPG", "image": "https://raw.githubusercontent.com/c42sly/A6071-drone-map-photos/main/DJI_0159.JPG" } }
+  ]
+}
